@@ -1,5 +1,7 @@
 # Mobile — Skills Passport (iOS) + Companion (Android)
 
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/Fhionnghaile/skills-passport-mobile/badge)](https://securityscorecards.dev/viewer/?uri=github.com/Fhionnghaile/skills-passport-mobile)
+
 [![CI](https://github.com/Fhionnghaile/skills-passport-mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/Fhionnghaile/skills-passport-mobile/actions/workflows/ci.yml) [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Fhionnghaile/skills-passport-mobile/badge)](https://scorecard.dev/viewer/?uri=github.com/Fhionnghaile/skills-passport-mobile)
 
 Native companions to the Derry **Veritas** verifiable-credentials service:
