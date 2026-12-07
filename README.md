@@ -25,6 +25,21 @@ issuer's public key. Because the Secure Enclave only holds P-256 keys, the Ed255
 `Curve25519.Signing` on iOS, `java.security` Ed25519 on Android); the Enclave/Keystore
 secure the device's *own* key.
 
+## Run it
+
+```bash
+# Cross-platform core (any machine with Python 3 and a JDK 17+)
+cd shared
+pip install cryptography && python gen_vector.py     # signs and self-verifies a test credential
+java VerifierCheck.java && java CanonicalCheck.java   # re-verifies the same vector with the JDK
+
+# iOS app tests (macOS with Xcode)
+cd ios/SkillsPassport && swift test
+
+# Android companion tests (Gradle and the Android SDK installed)
+cd android/companion && gradle test
+```
+
 ## How this was verified (honest note)
 
 This repo was built in a Linux sandbox with **no Swift toolchain** and with **Maven
